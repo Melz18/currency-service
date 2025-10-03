@@ -1,0 +1,7 @@
+br\atitus\currencyservice\CurrencyServiceApplication.class
+br\atitus\currencyservice\controllers\CurrencyController.class
+br\atitus\currencyservice\entities\Currency.class
+br\atitus\currencyservice\exceptions\ApiExceptionHandler$ErrorResponse.class
+br\atitus\currencyservice\exceptions\ApiExceptionHandler.class
+br\atitus\currencyservice\config\FlywayConfig.class
+br\atitus\currencyservice\repositories\CurrencyRepository.class
